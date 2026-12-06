@@ -1,0 +1,59 @@
+{
+  "name": "Rutgers–New Brunswick Computer Science B.A. — partial Stage 1 demonstration",
+  "scope": "Illustrative subset of the legacy CS111/CS112 sequence used before Spring 2027. The one-slot elective group is a prototype simplification. This fixture covers course prerequisites only and omits degree-wide and duplicate-credit policies.",
+  "requirement_sources": [
+    "https://www.cs.rutgers.edu/academics/undergraduate/introductory-computer-science-offerings?catid=64&id=303&view=article",
+    "https://www.cs.rutgers.edu/academics/undergraduate/electives"
+  ],
+  "requirements": {
+    "required_courses": ["01:198:112", "01:198:206", "01:198:211"],
+    "elective_groups": [
+      {"id": "cs_elective", "choose_k": 1, "courses": ["01:198:213", "01:198:336"]}
+    ]
+  },
+  "prerequisite_rules": {
+    "01:198:112": {"type": "course", "course": "01:198:111", "min_grade": "C"},
+    "01:198:206": {
+      "type": "and",
+      "requirements": [
+        {
+          "type": "or",
+          "requirements": [
+            {"type": "course", "course": "01:198:205", "min_grade": "C"},
+            {"type": "course", "course": "14:332:202", "min_grade": "C"}
+          ]
+        },
+        {"type": "course", "course": "01:640:152", "min_grade": "C"}
+      ]
+    },
+    "01:198:211": {
+      "type": "or",
+      "requirements": [
+        {"type": "course", "course": "01:198:112", "min_grade": "C"},
+        {"type": "course", "course": "14:332:351", "min_grade": "C"}
+      ]
+    },
+    "01:198:213": {"type": "course", "course": "01:198:112", "min_grade": "C"},
+    "01:198:336": {
+      "type": "and",
+      "requirements": [
+        {"type": "course", "course": "01:640:152", "min_grade": "C"},
+        {"type": "course", "course": "01:198:112", "min_grade": "C"},
+        {
+          "type": "or",
+          "requirements": [
+            {"type": "course", "course": "01:198:205", "min_grade": "C"},
+            {"type": "course", "course": "14:332:312", "min_grade": "C"}
+          ]
+        }
+      ]
+    }
+  },
+  "prerequisite_sources": {
+    "01:198:112": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-112-data-structures",
+    "01:198:206": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-206-introduction-to-discrete-structures-ii",
+    "01:198:211": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-211-computer-architecture",
+    "01:198:213": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-213-software-methodology",
+    "01:198:336": "https://www.cs.rutgers.edu/academics/undergraduate/course-synopses/course-details/01-198-336-principles-of-information-and-data-management"
+  }
+}
